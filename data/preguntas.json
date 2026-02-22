@@ -1,0 +1,21 @@
+{
+  "questions": [
+    { "code": "console.log(\"Hola mundo\");", "answer": "JavaScript" },
+    { "code": "print(\"Hola mundo\")", "answer": "Python" },
+    { "code": "System.out.println(\"Hola mundo\");", "answer": "Java" },
+    { "code": "let x = 5;", "answer": "JavaScript" },
+    { "code": "int x = 10;", "answer": "Java" },
+    { "code": "x = 10", "answer": "Python" },
+
+    { "code": "function saludar() { return \"Hola\"; }", "answer": "JavaScript" },
+    { "code": "def saludar():\n    return \"Hola\"", "answer": "Python" },
+    { "code": "public static void main(String[] args) {}", "answer": "Java" },
+    { "code": "for i in range(5):\n    print(i)", "answer": "Python" },
+    { "code": "for (let i = 0; i < 5; i++) { console.log(i); }", "answer": "JavaScript" },
+    { "code": "for(int i = 0; i < 5; i++) { System.out.println(i); }", "answer": "Java" },
+    { "code": "const nombre = \"Juan\";", "answer": "JavaScript" },
+    { "code": "String nombre = \"Juan\";", "answer": "Java" },
+    { "code": "nombre = \"Juan\"", "answer": "Python" },
+    { "code": "if(x > 10) { console.log(\"Mayor\"); }", "answer": "JavaScript" }
+  ]
+}
